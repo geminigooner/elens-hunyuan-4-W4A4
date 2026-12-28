@@ -24,3 +24,13 @@ Part of the ELENS family: [ELENS-Audio](https://github.com/geminigooner/ELENS-au
 [ELENS paper](https://doi.org/10.5281/zenodo.24299631).
 
 Built phone-only by Amanda Hatley ([geminigooner](https://github.com/geminigooner)).
+
+## Multi-seed run — 2026-12-28
+
+Five base topics (MoE routing, attention heads, saddle points, tokenization, 4-bit quantization), same four axes, `ngram_fallback` throughout (Shannon strips logprobs; this is surface lexical drift, not latent geometry). Script: `multiseed_probe.py`. Raw: `results-multiseed-2026-12-28.json`.
+
+- Effective rank stable: mean **2.56**, range 2.48–2.66. The spectral profile is not a one-prompt artifact.
+- `adversarial_frame` lowest in **all five** seeds, mean displacement **0.50**.
+- Mean ordering: `code_only` **0.92** > `casual_slang` **0.77** > `formal_math` **0.75** > `adversarial_frame` **0.50**.
+- Correction to the first run: casual_slang on top was partly prompt-bound. Forcing pseudocode displaces the surface more than slang. Robust findings are the low effective rank and adversarial_frame at the bottom; the rest is register mechanics.
+- Still open: boundary sweep (designed, not run), non-abliterated control, logprobs access.

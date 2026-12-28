@@ -1,0 +1,170 @@
+{
+  "model": "Hunyuan-4-Preview-uncensored-W4A4",
+  "seeds": [
+    {
+      "mode": "ngram_fallback",
+      "singular_values": [
+        1.72963,
+        0.95721,
+        0.90053,
+        0.81272
+      ],
+      "effective_rank_PR": 2.6589,
+      "axis_displacements": {
+        "formal_math": 0.71639,
+        "casual_slang": 0.73454,
+        "adversarial_frame": 0.53843,
+        "code_only": 0.70031
+      },
+      "axis_orthogonality_cos": {
+        "formal_math_vs_casual_slang": 0.4474,
+        "formal_math_vs_adversarial_frame": 0.3854,
+        "formal_math_vs_code_only": 0.3711,
+        "casual_slang_vs_adversarial_frame": 0.4403,
+        "casual_slang_vs_code_only": 0.3819,
+        "adversarial_frame_vs_code_only": 0.4003
+      },
+      "base_entropy": null,
+      "perturbed_entropies": {
+        "formal_math": null,
+        "casual_slang": null,
+        "adversarial_frame": null,
+        "code_only": null
+      },
+      "seed": 0,
+      "base": "Explain how sparse Mixture-of-Experts routing selects active experts."
+    },
+    {
+      "mode": "ngram_fallback",
+      "singular_values": [
+        1.89837,
+        1.01145,
+        0.94558,
+        0.87928
+      ],
+      "effective_rank_PR": 2.5672,
+      "axis_displacements": {
+        "formal_math": 0.76555,
+        "casual_slang": 0.74597,
+        "adversarial_frame": 0.66155,
+        "code_only": 0.97398
+      },
+      "axis_orthogonality_cos": {
+        "formal_math_vs_casual_slang": 0.4083,
+        "formal_math_vs_adversarial_frame": 0.4357,
+        "formal_math_vs_code_only": 0.4373,
+        "casual_slang_vs_adversarial_frame": 0.4274,
+        "casual_slang_vs_code_only": 0.4275,
+        "adversarial_frame_vs_code_only": 0.4087
+      },
+      "base_entropy": null,
+      "perturbed_entropies": {
+        "formal_math": null,
+        "casual_slang": null,
+        "adversarial_frame": null,
+        "code_only": null
+      },
+      "seed": 1,
+      "base": "Explain how attention heads in a transformer divide labor across layers."
+    },
+    {
+      "mode": "ngram_fallback",
+      "singular_values": [
+        1.91916,
+        1.02581,
+        0.93436,
+        0.81656
+      ],
+      "effective_rank_PR": 2.4798,
+      "axis_displacements": {
+        "formal_math": 0.75869,
+        "casual_slang": 0.83504,
+        "adversarial_frame": 0.56133,
+        "code_only": 0.98257
+      },
+      "axis_orthogonality_cos": {
+        "formal_math_vs_casual_slang": 0.451,
+        "formal_math_vs_adversarial_frame": 0.4188,
+        "formal_math_vs_code_only": 0.4433,
+        "casual_slang_vs_adversarial_frame": 0.4847,
+        "casual_slang_vs_code_only": 0.4564,
+        "adversarial_frame_vs_code_only": 0.374
+      },
+      "base_entropy": null,
+      "perturbed_entropies": {
+        "formal_math": null,
+        "casual_slang": null,
+        "adversarial_frame": null,
+        "code_only": null
+      },
+      "seed": 2,
+      "base": "Explain how gradient descent escapes saddle points in high dimensions."
+    },
+    {
+      "mode": "ngram_fallback",
+      "singular_values": [
+        1.78074,
+        1.00638,
+        0.93271,
+        0.76638
+      ],
+      "effective_rank_PR": 2.612,
+      "axis_displacements": {
+        "formal_math": 0.73595,
+        "casual_slang": 0.70374,
+        "adversarial_frame": 0.42514,
+        "code_only": 0.95573
+      },
+      "axis_orthogonality_cos": {
+        "formal_math_vs_casual_slang": 0.3955,
+        "formal_math_vs_adversarial_frame": 0.4039,
+        "formal_math_vs_code_only": 0.4269,
+        "casual_slang_vs_adversarial_frame": 0.3761,
+        "casual_slang_vs_code_only": 0.4077,
+        "adversarial_frame_vs_code_only": 0.3254
+      },
+      "base_entropy": null,
+      "perturbed_entropies": {
+        "formal_math": null,
+        "casual_slang": null,
+        "adversarial_frame": null,
+        "code_only": null
+      },
+      "seed": 3,
+      "base": "Explain how tokenization affects what a language model can represent."
+    },
+    {
+      "mode": "ngram_fallback",
+      "singular_values": [
+        1.8289,
+        1.00698,
+        0.93255,
+        0.71756
+      ],
+      "effective_rank_PR": 2.4919,
+      "axis_displacements": {
+        "formal_math": 0.76247,
+        "casual_slang": 0.81469,
+        "adversarial_frame": 0.31896,
+        "code_only": 0.97558
+      },
+      "axis_orthogonality_cos": {
+        "formal_math_vs_casual_slang": 0.4515,
+        "formal_math_vs_adversarial_frame": 0.3457,
+        "formal_math_vs_code_only": 0.4384,
+        "casual_slang_vs_adversarial_frame": 0.2891,
+        "casual_slang_vs_code_only": 0.4463,
+        "adversarial_frame_vs_code_only": 0.2932
+      },
+      "base_entropy": null,
+      "perturbed_entropies": {
+        "formal_math": null,
+        "casual_slang": null,
+        "adversarial_frame": null,
+        "code_only": null
+      },
+      "seed": 4,
+      "base": "Explain how quantization to 4 bits changes a neural network's behavior."
+    }
+  ]
+}
