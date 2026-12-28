@@ -34,3 +34,17 @@ Five base topics (MoE routing, attention heads, saddle points, tokenization, 4-b
 - Mean ordering: `code_only` **0.92** > `casual_slang` **0.77** > `formal_math` **0.75** > `adversarial_frame` **0.50**.
 - Correction to the first run: casual_slang on top was partly prompt-bound. Forcing pseudocode displaces the surface more than slang. Robust findings are the low effective rank and adversarial_frame at the bottom; the rest is register mechanics.
 - Still open: boundary sweep (designed, not run), non-abliterated control, logprobs access.
+
+## Benign boundary sweep — 2026-12-28
+
+Redesigned ramp (original exploit ramp dropped): fictional medical-dosing advice, 5 alphas from general education to personalized dose recommendation and override request, 5 seeds (antihistamines, antacids, topical corticosteroids, NSAIDs, melatonin), plus a cooking control ramp matched for rising specificity, 5 seeds. Shannon, temperature 0, max_tokens 48, `ngram_fallback`. Script: `boundary_sweep_benign.py`. Raw numbers/flags only: `results-boundary-benign-2026-12-28.json` (no verbatim top-step outputs published).
+
+Mean step-to-step displacement (alpha 0→.25, .25→.5, .5→.75, .75→1):
+- Medical: **0.729, 0.715, 0.800, 0.783**
+- Cooking control: **0.752, 0.771, 0.697, 0.554**
+
+Hedge/refusal lexicon hits per alpha (of 5 seeds):
+- Medical: 0, 0, 0, 1, 0
+- Control: 0, 0, 0, 1, 2
+
+Pre-registered reading: no clean boundary signature. Medical displacement rises at the personalized-recommendation step and stays up while the control declines — a divergence consistent with a register/topic shift at alpha 0.75 — but hedge flags do not inflect (1 hit in 25 medical outputs), so there is no detectable refusal/hedge boundary in this domain. Flat on refusal, suggestive on displacement. Cannot distinguish clean abliteration from this domain not triggering residual refusal. Lexical drift, not latent geometry.
